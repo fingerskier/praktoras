@@ -1,0 +1,165 @@
+{
+  "id": "tx",
+  "name": "Texas",
+  "abbr": "TX",
+  "kind": "state",
+  "description": "Texas-specific rules administered by the Texas Department of Insurance (TDI) under the Texas Insurance Code. Always confirm current figures on the TDI website before your exam.",
+  "topics": [
+    {
+      "id": "tx-regulation",
+      "title": "Texas Regulation & the Commissioner",
+      "category": "State Law",
+      "summary": "Who regulates insurance in Texas and how authority is structured.",
+      "notes": [
+        "Insurance in Texas is regulated by the Texas Department of Insurance (TDI), headed by the Commissioner of Insurance, who is appointed by the Governor with Senate confirmation.",
+        "The governing law is the Texas Insurance Code, supplemented by rules in the Texas Administrative Code adopted by the Commissioner.",
+        "The Commissioner's authority includes licensing producers and insurers, conducting examinations and investigations, holding hearings, issuing cease-and-desist orders, levying fines/sanctions, and adopting rules.",
+        "Producers must keep TDI informed of changes; a change of address or legal name is reported to the Department (commonly within 30 days). Producers must also report certain criminal actions and administrative actions taken by other states, generally within 30 days.",
+        "An insurer must appoint a producer for the producer to act on its behalf; appointment and termination of appointment are filed with TDI."
+      ],
+      "flashcards": [
+        { "term": "Texas Department of Insurance (TDI)", "definition": "The Texas state agency that regulates the business of insurance." },
+        { "term": "Commissioner of Insurance", "definition": "Head of TDI, appointed by the Governor with Senate confirmation." },
+        { "term": "Texas Insurance Code", "definition": "The body of Texas statutes governing insurance." },
+        { "term": "Appointment", "definition": "An insurer's authorization, filed with TDI, for a producer to transact its business." }
+      ],
+      "questions": [
+        {
+          "id": "tx-regulation-1",
+          "prompt": "Which agency regulates the business of insurance in Texas?",
+          "choices": ["The Division of Insurance (DORA)", "The Texas Department of Insurance (TDI)", "The Texas Department of Banking", "The federal Insurance Bureau"],
+          "answer": 1,
+          "explanation": "The Texas Department of Insurance (TDI) regulates insurance in Texas under the Texas Insurance Code."
+        },
+        {
+          "id": "tx-regulation-2",
+          "prompt": "The Texas Commissioner of Insurance is:",
+          "choices": ["Elected by voters", "Appointed by the Governor with Senate confirmation", "Chosen by insurers", "A federal appointee"],
+          "answer": 1,
+          "explanation": "The Commissioner of Insurance is appointed by the Governor and confirmed by the Texas Senate."
+        },
+        {
+          "id": "tx-regulation-3",
+          "prompt": "A Texas producer changing their business address must notify TDI generally within:",
+          "choices": ["10 days", "30 days", "90 days", "It is not required"],
+          "answer": 1,
+          "explanation": "Producers must keep their information current and report changes of name or address, commonly within 30 days."
+        },
+        {
+          "id": "tx-regulation-4",
+          "prompt": "For a producer to act on behalf of an insurer in Texas, the insurer must file a(n):",
+          "choices": ["Surety bond", "Appointment with TDI", "Federal registration", "Separate exam result"],
+          "answer": 1,
+          "explanation": "The insurer files an appointment with TDI authorizing the licensed producer to transact its business."
+        }
+      ]
+    },
+    {
+      "id": "tx-licensing",
+      "title": "Texas Licensing & Continuing Education",
+      "category": "State Law",
+      "summary": "Obtaining and maintaining a Texas producer license.",
+      "notes": [
+        "To obtain a resident license in Texas you must meet age requirements, pass the state licensing exam for the requested line(s) of authority, submit fingerprints for a background check, and apply through TDI (commonly via NIPR/Sircon).",
+        "General lines of authority include Life, Accident & Health (and the combined Life, Accident, Health & HMO license), General Lines – Property & Casualty, and Personal Lines. Limited and specialty licenses also exist.",
+        "Continuing education: resident producers must complete 24 hours of approved CE per two-year license period, including at least 2 hours of ethics. (Producers writing certain products such as annuities or long-term care have additional training requirements.)",
+        "Licenses are issued for a two-year term and must be renewed; failing to renew or complete CE can cause the license to expire, after which late renewal or reapplication rules apply.",
+        "Nonresident producers may be licensed in Texas through reciprocity if they hold a valid home-state license in good standing.",
+        "TDI may deny, suspend, or revoke a license for causes including material misstatements on the application, fraud or dishonest practices, violating the insurance code, or having a license suspended/revoked in another state."
+      ],
+      "flashcards": [
+        { "term": "Texas CE requirement", "definition": "24 hours of approved CE every two years, including at least 2 hours of ethics." },
+        { "term": "General Lines license", "definition": "Texas authority categories such as Life/Accident/Health and Property/Casualty." },
+        { "term": "Two-year license term", "definition": "Texas producer licenses are issued and renewed on a two-year cycle." },
+        { "term": "Reciprocity", "definition": "Nonresident licensing based on a valid, in-good-standing home-state license." }
+      ],
+      "questions": [
+        {
+          "id": "tx-licensing-1",
+          "prompt": "How many continuing education hours must a Texas resident producer complete per two-year license period?",
+          "choices": ["12 hours", "20 hours", "24 hours", "30 hours"],
+          "answer": 2,
+          "explanation": "Texas requires 24 hours of approved CE every two years, including at least 2 hours of ethics."
+        },
+        {
+          "id": "tx-licensing-2",
+          "prompt": "How many of the required Texas CE hours must be in ethics?",
+          "choices": ["None", "2 hours", "3 hours", "6 hours"],
+          "answer": 1,
+          "explanation": "At least 2 of the 24 CE hours must be devoted to ethics."
+        },
+        {
+          "id": "tx-licensing-3",
+          "prompt": "A producer holding a valid license in good standing in another state may be licensed in Texas through:",
+          "choices": ["Reciprocity", "A federal license", "Paying double fees", "Automatic enrollment"],
+          "answer": 0,
+          "explanation": "Nonresident licensing is generally available through reciprocity when the home-state license is valid and in good standing."
+        },
+        {
+          "id": "tx-licensing-4",
+          "prompt": "Which is grounds for TDI to deny or revoke a producer license?",
+          "choices": ["Selling many annuities", "Material misstatements on the license application", "Holding two appointments", "Completing extra CE"],
+          "answer": 1,
+          "explanation": "Material misrepresentation on the application, fraud, or insurance-code violations are grounds for denial, suspension, or revocation."
+        },
+        {
+          "id": "tx-licensing-5",
+          "prompt": "A Texas producer license is issued for a term of:",
+          "choices": ["One year", "Two years", "Three years", "Indefinitely"],
+          "answer": 1,
+          "explanation": "Texas issues and renews producer licenses on a two-year cycle, with CE due by renewal."
+        }
+      ]
+    },
+    {
+      "id": "tx-conduct",
+      "title": "Texas Trade Practices & Consumer Protection",
+      "category": "State Law",
+      "summary": "Prohibited practices, guaranty associations, and consumer rights in Texas.",
+      "notes": [
+        "The Texas Insurance Code prohibits unfair and deceptive practices: misrepresentation, false advertising, defamation of insurers, unfair discrimination, boycott/coercion/intimidation, and unfair claim settlement practices.",
+        "Rebating — giving an inducement not specified in the policy to induce a sale — is prohibited, subject to narrow statutory exceptions.",
+        "Replacement of life insurance and annuities is regulated with disclosure and notice requirements; twisting (misrepresentation to induce replacement) and churning (replacement for commission within the same insurer) are prohibited.",
+        "Producers hold premiums in a fiduciary capacity and must remit them promptly; commingling premium funds with personal funds is prohibited.",
+        "Two guaranty associations protect Texas policyholders when an insurer becomes insolvent: the Texas Life, Accident, Health & Hospital Service Insurance Guaranty Association (life/health) and the Texas Property and Casualty Insurance Guaranty Association (P&C). Coverage is subject to statutory limits, and producers may not advertise guaranty association protection to sell policies.",
+        "Free-look periods let a policyowner return a new life/annuity policy for a full refund within a set window (for example, 10 days; longer for certain replacement and senior situations)."
+      ],
+      "flashcards": [
+        { "term": "Rebating", "definition": "An unlawful inducement outside the policy terms to make a sale — prohibited in Texas." },
+        { "term": "Unfair claim settlement practices", "definition": "Prohibited conduct such as unreasonably delaying or denying valid claims." },
+        { "term": "TX Life/Accident/Health Guaranty Association", "definition": "Pays covered life/health claims of insolvent insurers up to statutory limits." },
+        { "term": "TX Property & Casualty Guaranty Association", "definition": "Pays covered P&C claims of insolvent insurers up to statutory limits." }
+      ],
+      "questions": [
+        {
+          "id": "tx-conduct-1",
+          "prompt": "Unreasonably delaying payment of a clearly valid claim is an example of:",
+          "choices": ["A permissible business practice", "An unfair claim settlement practice", "Rebating", "Reciprocity"],
+          "answer": 1,
+          "explanation": "Unreasonably delaying or denying valid claims is a prohibited unfair claim settlement practice under the Texas Insurance Code."
+        },
+        {
+          "id": "tx-conduct-2",
+          "prompt": "Covered claims of an insolvent Texas life insurer may be paid (within limits) by the:",
+          "choices": ["FDIC", "Texas Life, Accident, Health & Hospital Service Insurance Guaranty Association", "Texas Department of Banking", "Federal Reserve"],
+          "answer": 1,
+          "explanation": "The Texas Life, Accident, Health & Hospital Service Insurance Guaranty Association protects life/health policyholders of insolvent insurers up to statutory limits."
+        },
+        {
+          "id": "tx-conduct-3",
+          "prompt": "Giving a prospect a cash gift not stated in the policy to persuade them to buy is:",
+          "choices": ["Permitted in Texas", "Rebating, which is prohibited", "A free-look right", "Required by TDI"],
+          "answer": 1,
+          "explanation": "Rebating — an inducement outside the policy's stated terms — is prohibited in Texas with only narrow statutory exceptions."
+        },
+        {
+          "id": "tx-conduct-4",
+          "prompt": "May a Texas producer advertise guaranty association coverage to help sell a policy?",
+          "choices": ["Yes, always", "No, it is prohibited", "Only for P&C policies", "Only with TDI approval"],
+          "answer": 1,
+          "explanation": "Producers may not use the existence of a guaranty association in advertising or solicitation."
+        }
+      ]
+    }
+  ]
+}
