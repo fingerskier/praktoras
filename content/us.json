@@ -1,0 +1,414 @@
+{
+  "id": "us",
+  "name": "General / Federal",
+  "abbr": "US",
+  "kind": "core",
+  "description": "Insurance fundamentals and federal law that apply nationwide.",
+  "topics": [
+    {
+      "id": "us-concepts",
+      "title": "General Insurance Concepts",
+      "category": "General",
+      "summary": "Risk, the vocabulary of insurance, and why insurance works.",
+      "notes": [
+        "Insurance transfers the risk of a financial loss from an individual to an insurer in exchange for a premium. Only pure risk (chance of loss or no loss, no chance of gain) is insurable; speculative risk (gambling, investing) is not.",
+        "Peril is the cause of a loss (fire, theft, illness). Hazard is a condition that increases the chance or severity of a loss. Physical hazards are tangible (icy steps); moral hazards involve dishonesty (intentionally causing a loss); morale hazards involve carelessness due to having insurance.",
+        "The Law of Large Numbers lets insurers predict losses accurately across a large pool of similar risks. The larger the pool, the more credible the prediction.",
+        "Insurable interest must exist at the time of application for life insurance (you must benefit from the insured staying alive). For property insurance, insurable interest must exist at the time of loss.",
+        "Indemnity means restoring the insured to the financial position they were in before the loss — no better, no worse. Life insurance is generally a valued contract (pays a stated amount), not an indemnity contract.",
+        "Adverse selection is the tendency of higher-risk individuals to seek insurance more than lower-risk individuals; insurers fight it through underwriting."
+      ],
+      "flashcards": [
+        { "term": "Pure risk", "definition": "Chance of loss or no loss with no possibility of gain — the only insurable type of risk." },
+        { "term": "Peril", "definition": "The direct cause of a loss (e.g., fire, windstorm, illness)." },
+        { "term": "Hazard", "definition": "A condition that increases the likelihood or severity of a loss." },
+        { "term": "Law of Large Numbers", "definition": "The larger the number of similar exposures, the more predictable the loss experience becomes." },
+        { "term": "Insurable interest", "definition": "A financial stake in the continued life or property; required to avoid the policy being a wager." },
+        { "term": "Indemnity", "definition": "Restoring the insured to their pre-loss financial condition — no profit from a loss." },
+        { "term": "Adverse selection", "definition": "The tendency of poorer-than-average risks to seek or keep insurance." }
+      ],
+      "questions": [
+        {
+          "id": "us-concepts-1",
+          "prompt": "Which type of risk is insurable?",
+          "choices": ["Speculative risk", "Pure risk", "Financial risk from investing", "Risk of winning a bet"],
+          "answer": 1,
+          "explanation": "Only pure risk (loss or no loss, no chance of gain) is insurable. Speculative risk involves the possibility of gain and is not insurable."
+        },
+        {
+          "id": "us-concepts-2",
+          "prompt": "An insured leaves a candle burning unattended because she figures insurance will cover any damage. This is an example of a:",
+          "choices": ["Physical hazard", "Moral hazard", "Morale hazard", "Peril"],
+          "answer": 2,
+          "explanation": "A morale hazard is carelessness or indifference to loss because the person has insurance. (A moral hazard involves dishonesty/intentional acts.)"
+        },
+        {
+          "id": "us-concepts-3",
+          "prompt": "For a property insurance policy, insurable interest must exist:",
+          "choices": ["At the time of application only", "At the time of loss", "Both at application and at loss", "Insurable interest is not required for property"],
+          "answer": 1,
+          "explanation": "Property insurance requires insurable interest at the time of loss. Life insurance requires it at the time of application."
+        },
+        {
+          "id": "us-concepts-4",
+          "prompt": "The principle that an insured should not profit from a loss is called:",
+          "choices": ["Utmost good faith", "Indemnity", "Subrogation", "The law of large numbers"],
+          "answer": 1,
+          "explanation": "Indemnity restores the insured to their pre-loss financial position — no better and no worse."
+        },
+        {
+          "id": "us-concepts-5",
+          "prompt": "Which best describes a peril?",
+          "choices": ["A condition that increases the chance of loss", "The cause of a loss", "The financial value of property", "A type of insurance contract"],
+          "answer": 1,
+          "explanation": "A peril is the cause of a loss, such as fire or theft. A hazard increases the chance or severity of a loss."
+        },
+        {
+          "id": "us-concepts-6",
+          "prompt": "Underwriting helps insurers combat which problem?",
+          "choices": ["The law of large numbers", "Adverse selection", "Indemnity", "Reinsurance"],
+          "answer": 1,
+          "explanation": "Underwriting screens applicants so that higher-than-average risks are priced or declined appropriately, combating adverse selection."
+        }
+      ]
+    },
+    {
+      "id": "us-contracts",
+      "title": "Insurance Contract Law",
+      "category": "General",
+      "summary": "Elements of a contract and the special legal characteristics of insurance policies.",
+      "notes": [
+        "Every legal contract needs four elements: (1) offer and acceptance (agreement), (2) consideration (something of value exchanged — the applicant's premium and the insurer's promise to pay), (3) competent parties (legal age, mentally competent, not intoxicated), and (4) legal purpose.",
+        "Insurance contracts have special characteristics. Aleatory: the dollar amounts exchanged are unequal and depend on chance. Adhesion: drafted by the insurer and offered take-it-or-leave-it — ambiguities are construed against the insurer. Unilateral: only the insurer makes a legally enforceable promise. Conditional: payment depends on conditions (e.g., paying premiums, proof of loss).",
+        "Utmost good faith requires honesty from both parties. A representation is a statement believed true; a material misrepresentation can void the contract. A warranty is a statement guaranteed true. Concealment is the deliberate withholding of a material fact. Fraud is intentional deceit to gain an advantage.",
+        "Waiver is the voluntary giving up of a known right. Estoppel prevents a party from asserting a right that was waived. Parol evidence rule: a written contract cannot be altered by prior oral statements.",
+        "An applicant for individual life/health typically makes the offer by submitting the application with the initial premium; the insurer accepts by issuing the policy as applied for."
+      ],
+      "flashcards": [
+        { "term": "Consideration", "definition": "The value each party gives — the applicant's premium and statements, and the insurer's promise to pay covered claims." },
+        { "term": "Aleatory contract", "definition": "An exchange of unequal amounts depending on an uncertain event." },
+        { "term": "Contract of adhesion", "definition": "Written by one party (the insurer); ambiguities are interpreted in favor of the insured." },
+        { "term": "Unilateral contract", "definition": "Only one party (the insurer) makes a legally enforceable promise." },
+        { "term": "Representation", "definition": "A statement believed to be true; if material and false it can void the policy." },
+        { "term": "Warranty", "definition": "A statement guaranteed to be true; any breach can void coverage." },
+        { "term": "Concealment", "definition": "Intentionally withholding a material fact during the application." },
+        { "term": "Estoppel", "definition": "Legal bar preventing a party from reasserting a right it previously waived." }
+      ],
+      "questions": [
+        {
+          "id": "us-contracts-1",
+          "prompt": "Because an insurance contract is one of adhesion, any ambiguity in the policy is interpreted:",
+          "choices": ["In favor of the insurer", "In favor of the insured", "By a neutral arbitrator only", "According to state averages"],
+          "answer": 1,
+          "explanation": "A contract of adhesion is drafted by the insurer, so ambiguous language is construed against the drafter and in favor of the insured."
+        },
+        {
+          "id": "us-contracts-2",
+          "prompt": "An insurance contract in which only the insurer makes a legally enforceable promise is:",
+          "choices": ["Bilateral", "Unilateral", "Aleatory", "Conditional"],
+          "answer": 1,
+          "explanation": "Insurance is unilateral — only the insurer is legally bound to perform; the insured can stop paying premiums without being sued."
+        },
+        {
+          "id": "us-contracts-3",
+          "prompt": "Which is NOT one of the four required elements of a legal contract?",
+          "choices": ["Offer and acceptance", "Consideration", "Legal purpose", "Indemnity"],
+          "answer": 3,
+          "explanation": "The four elements are agreement (offer/acceptance), consideration, competent parties, and legal purpose. Indemnity is a principle, not a contract element."
+        },
+        {
+          "id": "us-contracts-4",
+          "prompt": "A statement on an application that is believed to be true to the best of the applicant's knowledge is a:",
+          "choices": ["Warranty", "Representation", "Concealment", "Waiver"],
+          "answer": 1,
+          "explanation": "A representation is believed true. A warranty is guaranteed to be true. Most application statements are treated as representations."
+        },
+        {
+          "id": "us-contracts-5",
+          "prompt": "The voluntary giving up of a known right is called:",
+          "choices": ["Estoppel", "Waiver", "Subrogation", "Concealment"],
+          "answer": 1,
+          "explanation": "A waiver is the intentional relinquishment of a known right. Estoppel then prevents that party from later reasserting it."
+        },
+        {
+          "id": "us-contracts-6",
+          "prompt": "The fact that the dollar values exchanged in an insurance policy are unequal makes it a(n):",
+          "choices": ["Conditional contract", "Aleatory contract", "Unilateral contract", "Contract of adhesion"],
+          "answer": 1,
+          "explanation": "Aleatory means an unequal exchange of value depending on an uncertain event — a small premium may yield a large benefit, or none."
+        }
+      ]
+    },
+    {
+      "id": "us-life",
+      "title": "Life Insurance Fundamentals",
+      "category": "Life",
+      "summary": "Term vs. permanent coverage, key riders, and policy options.",
+      "notes": [
+        "Term life provides pure death-benefit protection for a specified period with no cash value. Common forms: level term (level death benefit and premium), decreasing term (death benefit declines, often used for mortgages), and increasing term. Term is the lowest-cost coverage per dollar of death benefit.",
+        "Whole life is permanent insurance with level premiums, a guaranteed death benefit, and guaranteed cash value that grows tax-deferred and endows at age 100 (or 121 under newer tables). Variations include straight/ordinary, limited-pay, and single-premium.",
+        "Universal life (UL) is flexible-premium, adjustable-death-benefit permanent insurance that separates the policy into a cost-of-insurance charge and a cash-value account. Option A pays a level death benefit; Option B pays the face amount plus the cash value.",
+        "Common riders: Waiver of Premium (waives premiums on total disability), Accidental Death (multiple indemnity), Guaranteed Insurability (buy more coverage without proving insurability), Accelerated Death Benefit (early payout for terminal illness), and Child/Spouse term riders.",
+        "Settlement options for paying the death benefit: lump sum; interest only; fixed period; fixed amount; and life income (annuitized). Nonforfeiture options (for permanent policies the owner surrenders): cash surrender value, reduced paid-up insurance, and extended term insurance.",
+        "Dividend options on participating policies: cash, reduce premium, accumulate at interest, paid-up additions, and one-year term. Dividends are a return of overcharged premium and are not taxable."
+      ],
+      "flashcards": [
+        { "term": "Term life", "definition": "Temporary coverage for a set period with a death benefit but no cash value." },
+        { "term": "Whole life", "definition": "Permanent insurance with level premiums, guaranteed death benefit, and guaranteed cash value." },
+        { "term": "Universal life", "definition": "Flexible-premium permanent insurance with an adjustable death benefit and a separate cash-value account." },
+        { "term": "Waiver of premium", "definition": "Rider that pays the policy's premiums if the insured becomes totally disabled." },
+        { "term": "Accelerated death benefit", "definition": "Rider allowing early payment of part of the death benefit for a terminal/chronic illness." },
+        { "term": "Nonforfeiture options", "definition": "Cash surrender, reduced paid-up insurance, or extended term — ways to use accumulated cash value." },
+        { "term": "Paid-up additions", "definition": "A dividend option that buys small amounts of additional permanent insurance." }
+      ],
+      "questions": [
+        {
+          "id": "us-life-1",
+          "prompt": "Which type of life insurance provides a death benefit but builds no cash value?",
+          "choices": ["Whole life", "Universal life", "Term life", "Variable life"],
+          "answer": 2,
+          "explanation": "Term life is pure protection for a set period and accumulates no cash value, which is why it costs the least per dollar of coverage."
+        },
+        {
+          "id": "us-life-2",
+          "prompt": "A policy that lets the owner adjust both the premium and the death benefit, with a separate cash-value account, is:",
+          "choices": ["Whole life", "Universal life", "Decreasing term", "Limited-pay whole life"],
+          "answer": 1,
+          "explanation": "Universal life features flexible premiums and an adjustable death benefit, separating cost of insurance from the cash-value account."
+        },
+        {
+          "id": "us-life-3",
+          "prompt": "Decreasing term insurance is most commonly used to:",
+          "choices": ["Fund retirement", "Cover a declining mortgage balance", "Provide lifetime coverage", "Build tax-deferred savings"],
+          "answer": 1,
+          "explanation": "Decreasing term's falling death benefit matches a declining loan balance, making it popular for mortgage protection."
+        },
+        {
+          "id": "us-life-4",
+          "prompt": "The rider that pays an additional benefit if the insured dies in an accident is the:",
+          "choices": ["Waiver of premium rider", "Guaranteed insurability rider", "Accidental death rider", "Accelerated death benefit rider"],
+          "answer": 2,
+          "explanation": "The accidental death (multiple indemnity) rider pays an extra amount when death results from a covered accident."
+        },
+        {
+          "id": "us-life-5",
+          "prompt": "Which is a nonforfeiture option?",
+          "choices": ["Paid-up additions", "Reduced paid-up insurance", "Accumulate at interest", "Fixed-period settlement"],
+          "answer": 1,
+          "explanation": "Reduced paid-up insurance is a nonforfeiture option using the cash value. Paid-up additions and accumulate-at-interest are dividend options."
+        },
+        {
+          "id": "us-life-6",
+          "prompt": "Policy dividends from a participating whole life policy are:",
+          "choices": ["Taxable as ordinary income", "Considered a return of premium and not taxable", "Always paid in cash", "Guaranteed each year"],
+          "answer": 1,
+          "explanation": "Dividends are treated as a return of overpaid premium, so they are generally not taxable; they are also never guaranteed."
+        }
+      ]
+    },
+    {
+      "id": "us-health",
+      "title": "Health Insurance Fundamentals",
+      "category": "Health",
+      "summary": "Medical expense and disability coverage, managed care, and cost-sharing terms.",
+      "notes": [
+        "Medical expense insurance pays for the costs of treating illness or injury. Disability income insurance replaces a portion of lost earnings when the insured cannot work.",
+        "Cost-sharing terms: the deductible is the amount the insured pays before coverage begins; coinsurance is the percentage split after the deductible (e.g., 80/20); a copayment is a flat dollar amount per service; the out-of-pocket maximum caps the insured's annual cost-sharing; the stop-loss limit is the point after which the plan pays 100%.",
+        "Managed care: an HMO emphasizes prevention, requires using network providers and a primary care physician (PCP) gatekeeper for referrals, and offers little out-of-network coverage. A PPO offers a network at lower cost but covers out-of-network care at a higher cost and needs no referrals. A POS plan blends HMO and PPO features.",
+        "Disability income concepts: the elimination (waiting) period is the time between disability and the first benefit payment; the benefit period is how long benefits last. 'Own occupation' pays if you cannot perform your own job; 'any occupation' pays only if you cannot perform any reasonable job — a stricter definition.",
+        "Group health is typically guaranteed-issue with no individual underwriting. COBRA (federal) lets eligible employees of employers with 20+ workers continue group coverage for generally 18–36 months after a qualifying event, paying up to 102% of the premium.",
+        "Required uniform individual health provisions include the grace period, reinstatement, notice of claim, proof of loss, and time limit on certain defenses (incontestability after typically 2–3 years)."
+      ],
+      "flashcards": [
+        { "term": "Deductible", "definition": "Amount the insured pays out of pocket before the policy starts paying." },
+        { "term": "Coinsurance", "definition": "The percentage of covered costs shared between insurer and insured after the deductible." },
+        { "term": "Out-of-pocket maximum", "definition": "The most an insured pays in cost-sharing during a policy period, after which the plan pays 100%." },
+        { "term": "HMO", "definition": "Managed care plan using a network and a PCP gatekeeper; minimal out-of-network coverage." },
+        { "term": "PPO", "definition": "Managed care plan with a preferred network and partial out-of-network coverage, no referrals needed." },
+        { "term": "Elimination period", "definition": "The waiting time in a disability policy before benefits begin." },
+        { "term": "Own occupation", "definition": "Disability definition paying if the insured cannot perform the duties of their own job." },
+        { "term": "COBRA", "definition": "Federal law allowing continuation of group health coverage after qualifying events (employers with 20+ employees)." }
+      ],
+      "questions": [
+        {
+          "id": "us-health-1",
+          "prompt": "The amount an insured must pay before the health policy begins to pay is the:",
+          "choices": ["Coinsurance", "Deductible", "Copayment", "Premium"],
+          "answer": 1,
+          "explanation": "The deductible is the initial out-of-pocket amount paid before benefits start. Coinsurance and copays apply after the deductible."
+        },
+        {
+          "id": "us-health-2",
+          "prompt": "Which managed care plan requires members to select a primary care physician who controls referrals?",
+          "choices": ["PPO", "HMO", "Indemnity plan", "POS without gatekeeper"],
+          "answer": 1,
+          "explanation": "HMOs use a PCP gatekeeper to coordinate and authorize referrals to specialists, and emphasize in-network preventive care."
+        },
+        {
+          "id": "us-health-3",
+          "prompt": "In a disability income policy, the period between the onset of disability and the first benefit payment is the:",
+          "choices": ["Benefit period", "Probationary period", "Elimination period", "Grace period"],
+          "answer": 2,
+          "explanation": "The elimination (waiting) period is the time the insured must be disabled before benefits begin; a longer one lowers the premium."
+        },
+        {
+          "id": "us-health-4",
+          "prompt": "Which disability definition is HARDER to qualify for benefits under?",
+          "choices": ["Own occupation", "Any occupation", "Presumptive disability", "Residual disability"],
+          "answer": 1,
+          "explanation": "'Any occupation' pays only if the insured cannot perform any reasonable job, a stricter standard than 'own occupation.'"
+        },
+        {
+          "id": "us-health-5",
+          "prompt": "COBRA continuation of group health coverage generally applies to employers with at least how many employees?",
+          "choices": ["2", "10", "20", "50"],
+          "answer": 2,
+          "explanation": "Federal COBRA applies to employers with 20 or more employees; many states have 'mini-COBRA' laws for smaller employers."
+        },
+        {
+          "id": "us-health-6",
+          "prompt": "After the deductible, an 80/20 coinsurance plan means the insurer pays:",
+          "choices": ["20% and the insured pays 80%", "80% and the insured pays 20%", "100% up to the limit", "A flat copay per visit"],
+          "answer": 1,
+          "explanation": "In 80/20 coinsurance the insurer pays 80% of covered charges and the insured pays the remaining 20% until the out-of-pocket max."
+        }
+      ]
+    },
+    {
+      "id": "us-pc",
+      "title": "Property & Casualty Fundamentals",
+      "category": "Property & Casualty",
+      "summary": "Property vs. liability coverage, negligence, and core P&C provisions.",
+      "notes": [
+        "Property insurance covers loss or damage to the insured's own property; casualty (liability) insurance covers legal liability for injury or damage the insured causes to others. Many policies (homeowners, auto) combine both.",
+        "Liability rests on negligence — failure to use the care a reasonable person would. The four elements are duty, breach of duty, proximate cause, and damages. Defenses include comparative/contributory negligence and assumption of risk.",
+        "Property valuation: Actual Cash Value (ACV) = replacement cost minus depreciation. Replacement Cost coverage pays to repair/replace without deducting depreciation (subject to limits and conditions). Functional replacement and agreed value are other methods.",
+        "Coinsurance clause in property policies requires the insured to carry coverage equal to a stated percentage (often 80%) of value; underinsuring triggers a penalty on partial losses. Formula: (carried / required) × loss − deductible = payment.",
+        "Other key concepts: the deductible reduces small claims; the limit of insurance caps the payout; subrogation lets the insurer recover from the at-fault third party after paying a claim; and 'occurrence' vs 'claims-made' triggers determine when liability coverage responds.",
+        "Common policy parts: Declarations (the who/what/how much), Insuring Agreement, Conditions, and Exclusions — the 'DICE' structure."
+      ],
+      "flashcards": [
+        { "term": "Property insurance", "definition": "Covers damage to or loss of the insured's own property." },
+        { "term": "Casualty/liability insurance", "definition": "Covers the insured's legal responsibility for harm to others." },
+        { "term": "Negligence", "definition": "Failure to exercise reasonable care; requires duty, breach, proximate cause, and damages." },
+        { "term": "Actual Cash Value (ACV)", "definition": "Replacement cost minus depreciation." },
+        { "term": "Coinsurance clause", "definition": "Property provision penalizing the insured for carrying less than a required percentage of value." },
+        { "term": "Subrogation", "definition": "The insurer's right to recover a paid claim from the responsible third party." },
+        { "term": "Declarations", "definition": "The policy page stating the insured, property, coverages, limits, and premium." }
+      ],
+      "questions": [
+        {
+          "id": "us-pc-1",
+          "prompt": "Insurance that covers the insured's legal liability for injuring others is:",
+          "choices": ["Property insurance", "Casualty (liability) insurance", "Life insurance", "Disability insurance"],
+          "answer": 1,
+          "explanation": "Casualty/liability insurance responds when the insured is legally responsible for bodily injury or property damage to others."
+        },
+        {
+          "id": "us-pc-2",
+          "prompt": "Actual Cash Value is best defined as:",
+          "choices": ["Replacement cost with no deduction", "Replacement cost minus depreciation", "Original purchase price", "Market value of the land"],
+          "answer": 1,
+          "explanation": "ACV equals replacement cost minus depreciation, reflecting the property's used condition at the time of loss."
+        },
+        {
+          "id": "us-pc-3",
+          "prompt": "Which is NOT one of the four elements required to prove negligence?",
+          "choices": ["Duty owed", "Breach of duty", "Insurable interest", "Damages"],
+          "answer": 2,
+          "explanation": "Negligence requires duty, breach, proximate cause, and damages. Insurable interest is a separate insurance principle."
+        },
+        {
+          "id": "us-pc-4",
+          "prompt": "An insurer pays a claim, then sues the at-fault driver to recover its payment. This right is:",
+          "choices": ["Indemnity", "Subrogation", "Coinsurance", "Salvage"],
+          "answer": 1,
+          "explanation": "Subrogation allows the insurer, after paying the insured, to pursue the responsible third party to recover the amount paid."
+        },
+        {
+          "id": "us-pc-5",
+          "prompt": "A property policy requires 80% coinsurance. A home valued at $300,000 is insured for $180,000 and has a $40,000 loss (no deductible). The insurer pays approximately:",
+          "choices": ["$40,000", "$30,000", "$24,000", "$18,000"],
+          "answer": 1,
+          "explanation": "Required = 80% of $300,000 = $240,000. Carried/required = 180,000/240,000 = 0.75. 0.75 × $40,000 = $30,000."
+        },
+        {
+          "id": "us-pc-6",
+          "prompt": "Which policy section names the insured, the property, the limits, and the premium?",
+          "choices": ["Insuring agreement", "Conditions", "Declarations", "Exclusions"],
+          "answer": 2,
+          "explanation": "The Declarations page contains the specifics: named insured, covered property, coverage limits, deductible, and premium."
+        }
+      ]
+    },
+    {
+      "id": "us-ethics",
+      "title": "Federal Regulation & Ethics",
+      "category": "Ethics & Law",
+      "summary": "Federal laws every producer must follow, plus duties to clients.",
+      "notes": [
+        "McCarran-Ferguson Act (1945): insurance is primarily regulated by the states, but federal law applies where it specifically addresses insurance. This is why licensing is state-based.",
+        "Fair Credit Reporting Act (FCRA): governs consumer/investigative reports used in underwriting. Applicants must be notified that a report may be obtained, and told if an adverse decision was based on one.",
+        "Gramm-Leach-Bliley Act (GLBA): protects nonpublic personal financial information; requires privacy notices and an opportunity to opt out of certain information sharing.",
+        "HIPAA: protects the privacy and security of health information and provides portability/limits on pre-existing condition exclusions in group health.",
+        "Fraud and the federal Violent Crime Control Act / 18 U.S.C. 1033-1034: a person convicted of a crime involving dishonesty or breach of trust may not work in insurance affecting interstate commerce without written consent from the state regulator.",
+        "Telemarketing/Do-Not-Call rules (TCPA/FTC) restrict unsolicited calls. The USA PATRIOT Act / anti-money-laundering rules require certain producers to complete AML training and report suspicious activity, especially for cash-value and annuity products.",
+        "Producer duties and ethics: act in the client's best interest, recommend suitable products, avoid misrepresentation, never commingle premiums (fiduciary duty), disclose conflicts, and avoid prohibited practices like twisting (misrepresentation to induce replacement), churning (replacing with the same insurer for commission), rebating (sharing commission to induce a sale where prohibited), and defamation."
+      ],
+      "flashcards": [
+        { "term": "McCarran-Ferguson Act", "definition": "Federal law affirming that states are the primary regulators of insurance." },
+        { "term": "Fair Credit Reporting Act (FCRA)", "definition": "Requires notice when consumer reports are used and disclosure of adverse decisions based on them." },
+        { "term": "Gramm-Leach-Bliley Act (GLBA)", "definition": "Protects nonpublic personal financial information; requires privacy notices and opt-out." },
+        { "term": "HIPAA", "definition": "Federal law protecting health information privacy and improving group health portability." },
+        { "term": "18 U.S.C. 1033", "definition": "Bars those convicted of dishonesty crimes from the insurance business without regulator consent." },
+        { "term": "Twisting", "definition": "Using misrepresentation to convince a client to replace an existing policy." },
+        { "term": "Churning", "definition": "Replacing policies within the same insurer mainly to generate commissions." },
+        { "term": "Rebating", "definition": "Giving part of the commission or another inducement to a client to make a sale (often prohibited)." }
+      ],
+      "questions": [
+        {
+          "id": "us-ethics-1",
+          "prompt": "Which federal law established that the states are the primary regulators of insurance?",
+          "choices": ["Gramm-Leach-Bliley Act", "McCarran-Ferguson Act", "HIPAA", "Dodd-Frank Act"],
+          "answer": 1,
+          "explanation": "The McCarran-Ferguson Act (1945) affirms state regulation of insurance, which is why each state issues its own licenses."
+        },
+        {
+          "id": "us-ethics-2",
+          "prompt": "Under the Fair Credit Reporting Act, an applicant must be notified:",
+          "choices": ["Only if approved", "That a consumer report may be obtained and if an adverse decision was based on it", "Of the agent's commission", "Of the insurer's financial rating"],
+          "answer": 1,
+          "explanation": "FCRA requires disclosure that a report may be obtained and notice when an adverse underwriting decision is based on such a report."
+        },
+        {
+          "id": "us-ethics-3",
+          "prompt": "Convincing a client to replace a policy through misleading statements is the prohibited practice of:",
+          "choices": ["Rebating", "Twisting", "Commingling", "Defamation"],
+          "answer": 1,
+          "explanation": "Twisting is misrepresentation used to induce a policy replacement. Churning is similar but within the same insurer."
+        },
+        {
+          "id": "us-ethics-4",
+          "prompt": "A producer who deposits client premiums into their personal account has committed:",
+          "choices": ["Rebating", "Twisting", "Commingling of funds", "Coinsurance"],
+          "answer": 2,
+          "explanation": "Mixing client/insurer funds with personal funds is commingling, a breach of the producer's fiduciary duty."
+        },
+        {
+          "id": "us-ethics-5",
+          "prompt": "Gramm-Leach-Bliley primarily protects:",
+          "choices": ["Health information", "Nonpublic personal financial information", "Credit scores only", "Trade secrets"],
+          "answer": 1,
+          "explanation": "GLBA safeguards nonpublic personal financial information and requires privacy notices with an opt-out for certain sharing."
+        },
+        {
+          "id": "us-ethics-6",
+          "prompt": "Under 18 U.S.C. 1033, a person convicted of a felony involving dishonesty may work in insurance only if they:",
+          "choices": ["Wait ten years", "Obtain written consent from the state insurance regulator", "Pay a fine", "Pass the exam again"],
+          "answer": 1,
+          "explanation": "Federal law bars such individuals from the insurance business unless they receive written consent (1033 waiver) from the regulator."
+        }
+      ]
+    }
+  ]
+}

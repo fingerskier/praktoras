@@ -1,0 +1,165 @@
+{
+  "id": "co",
+  "name": "Colorado",
+  "abbr": "CO",
+  "kind": "state",
+  "description": "Colorado-specific rules administered by the Division of Insurance (within DORA) under Title 10, C.R.S. Always confirm current figures on the Division of Insurance website before your exam.",
+  "topics": [
+    {
+      "id": "co-regulation",
+      "title": "Colorado Regulation & the Commissioner",
+      "category": "State Law",
+      "summary": "Who regulates insurance in Colorado and the scope of their authority.",
+      "notes": [
+        "Insurance in Colorado is regulated by the Division of Insurance, a part of the Department of Regulatory Agencies (DORA). It is headed by the Commissioner of Insurance.",
+        "The governing law is Title 10 of the Colorado Revised Statutes (C.R.S.). The Commissioner issues regulations (bulletins and rules) to implement the statutes.",
+        "The Commissioner's powers include issuing and revoking licenses, examining insurers and producers, holding hearings, issuing cease-and-desist orders, and imposing fines for violations of the insurance code.",
+        "Producers must notify the Division of a change of legal name or address (commonly within 30 days) and must report administrative actions and criminal prosecutions/convictions, typically within 30 days.",
+        "A producer must hold an appointment from an insurer to act on its behalf, and may not transact insurance for an insurer that has not appointed them."
+      ],
+      "flashcards": [
+        { "term": "Division of Insurance", "definition": "Colorado's insurance regulator, housed within the Department of Regulatory Agencies (DORA)." },
+        { "term": "Commissioner of Insurance", "definition": "The official who heads the Colorado Division of Insurance and enforces Title 10, C.R.S." },
+        { "term": "Title 10, C.R.S.", "definition": "The Colorado Revised Statutes article governing insurance." },
+        { "term": "Appointment", "definition": "An insurer's authorization for a producer to transact business on its behalf." }
+      ],
+      "questions": [
+        {
+          "id": "co-regulation-1",
+          "prompt": "Which agency regulates insurance in Colorado?",
+          "choices": ["The Texas Department of Insurance", "The Division of Insurance within DORA", "The federal Department of Insurance", "The Colorado Bar Association"],
+          "answer": 1,
+          "explanation": "Colorado's Division of Insurance, part of the Department of Regulatory Agencies (DORA), regulates insurance under Title 10, C.R.S."
+        },
+        {
+          "id": "co-regulation-2",
+          "prompt": "The Colorado official responsible for enforcing the insurance code is the:",
+          "choices": ["Attorney General", "Commissioner of Insurance", "Governor", "Secretary of State"],
+          "answer": 1,
+          "explanation": "The Commissioner of Insurance heads the Division of Insurance and is responsible for administering and enforcing Title 10."
+        },
+        {
+          "id": "co-regulation-3",
+          "prompt": "A Colorado producer who changes their home address should notify the Division of Insurance generally within:",
+          "choices": ["10 days", "30 days", "60 days", "It is not required"],
+          "answer": 1,
+          "explanation": "Producers are required to keep their information current and report changes of name or address to the Division, commonly within 30 days."
+        },
+        {
+          "id": "co-regulation-4",
+          "prompt": "Before a producer may transact business for an insurer, the producer must have a(n):",
+          "choices": ["Surety bond from the insurer", "Appointment from that insurer", "Separate license per product", "Letter from the Governor"],
+          "answer": 1,
+          "explanation": "An appointment authorizes a licensed producer to act on behalf of a specific insurer."
+        }
+      ]
+    },
+    {
+      "id": "co-licensing",
+      "title": "Colorado Licensing & Continuing Education",
+      "category": "State Law",
+      "summary": "Getting and keeping a Colorado producer license.",
+      "notes": [
+        "To obtain a resident producer license you must meet age requirements, complete any required pre-licensing where applicable, pass the state licensing exam for the line(s) of authority, submit fingerprints for a background check, and apply through the Division (commonly via NIPR).",
+        "Lines of authority include life, accident & health/sickness, property, casualty, personal lines, and others; you are licensed only for the lines you qualify for.",
+        "Continuing education: resident producers must complete 24 hours of approved CE every 2 years, including at least 3 hours of ethics. CE is due by the license renewal/expiration date.",
+        "Licenses are renewed on a biennial cycle. Failure to complete CE or pay the renewal fee can cause the license to lapse; reinstatement rules and possible penalties then apply.",
+        "Nonresident producers may obtain a Colorado license through reciprocity if they hold a valid license in good standing in their home state and that state offers reciprocity.",
+        "The Commissioner may deny, suspend, or revoke a license for causes such as providing false information on the application, violating insurance laws, fraud, misrepresentation, or having a license revoked in another state."
+      ],
+      "flashcards": [
+        { "term": "Lines of authority", "definition": "Categories a producer is licensed to sell, e.g., life, accident & health, property, casualty." },
+        { "term": "Colorado CE requirement", "definition": "24 hours of approved continuing education every 2 years, including 3 hours of ethics." },
+        { "term": "Biennial renewal", "definition": "Colorado producer licenses are renewed every two years." },
+        { "term": "Reciprocity", "definition": "A nonresident may be licensed based on a valid home-state license in good standing." }
+      ],
+      "questions": [
+        {
+          "id": "co-licensing-1",
+          "prompt": "How many hours of continuing education must a Colorado resident producer complete each two-year period?",
+          "choices": ["12 hours", "16 hours", "24 hours", "40 hours"],
+          "answer": 2,
+          "explanation": "Colorado requires 24 CE hours every two years, including at least 3 hours of ethics."
+        },
+        {
+          "id": "co-licensing-2",
+          "prompt": "Of the required Colorado CE hours, how many must be in ethics?",
+          "choices": ["1 hour", "3 hours", "6 hours", "None"],
+          "answer": 1,
+          "explanation": "At least 3 of the 24 CE hours must cover ethics."
+        },
+        {
+          "id": "co-licensing-3",
+          "prompt": "A producer licensed and in good standing in another state may obtain a Colorado nonresident license through:",
+          "choices": ["A second full exam", "Reciprocity", "A federal waiver", "Purchasing an appointment"],
+          "answer": 1,
+          "explanation": "Nonresident licensing is generally granted through reciprocity when the home-state license is valid and in good standing."
+        },
+        {
+          "id": "co-licensing-4",
+          "prompt": "Which is a ground for the Commissioner to revoke a Colorado producer license?",
+          "choices": ["Selling too many policies", "Providing false information on the license application", "Earning high commissions", "Holding multiple appointments"],
+          "answer": 1,
+          "explanation": "Material misrepresentation or false statements on a license application are grounds for denial, suspension, or revocation."
+        },
+        {
+          "id": "co-licensing-5",
+          "prompt": "Colorado producer licenses are renewed on what cycle?",
+          "choices": ["Annually", "Every two years (biennially)", "Every three years", "They never expire"],
+          "answer": 1,
+          "explanation": "Colorado uses a biennial renewal cycle, with CE due by the renewal date."
+        }
+      ]
+    },
+    {
+      "id": "co-conduct",
+      "title": "Colorado Trade Practices & Consumer Protection",
+      "category": "State Law",
+      "summary": "Prohibited practices and the Colorado guaranty association.",
+      "notes": [
+        "Colorado's Unfair Competition / Deceptive Practices provisions prohibit misrepresentation, false advertising, defamation of insurers, unfair discrimination, boycott/coercion, and improper claims practices.",
+        "Rebating — offering an inducement not stated in the policy to influence a purchase — is generally prohibited, with limited statutory exceptions.",
+        "Replacement of life insurance and annuities is regulated: producers must follow disclosure and notice requirements designed to protect consumers from unsuitable replacements (no twisting or churning).",
+        "Producers owe a fiduciary duty for premiums collected and must promptly remit them; commingling premium funds with personal funds is prohibited.",
+        "The Colorado Life and Health Insurance Protection Association is the state guaranty association that pays covered claims (within statutory limits) if a member life/health insurer becomes insolvent. A separate property/casualty guaranty association covers P&C insurers. Producers may not use the guaranty association in advertising to sell policies.",
+        "Free-look periods give policyowners a window (for example, commonly 10 days, longer for replacements and certain senior products) to return a new policy for a full refund."
+      ],
+      "flashcards": [
+        { "term": "Rebating", "definition": "Offering an unlawful inducement outside the policy terms to make a sale — prohibited in Colorado." },
+        { "term": "Twisting / Churning", "definition": "Misleading a client into replacing a policy; regulated by Colorado's replacement rules." },
+        { "term": "CO Life & Health Insurance Protection Association", "definition": "Colorado's guaranty association covering claims of insolvent life/health insurers up to statutory limits." },
+        { "term": "Free-look period", "definition": "A window to return a new policy for a full premium refund (commonly 10 days)." }
+      ],
+      "questions": [
+        {
+          "id": "co-conduct-1",
+          "prompt": "Offering a client a gift not specified in the policy to induce them to buy is generally:",
+          "choices": ["Allowed if under $100", "Rebating, which is prohibited", "Required disclosure", "A free-look right"],
+          "answer": 1,
+          "explanation": "Rebating — an inducement outside the policy's stated terms — is generally prohibited under Colorado's trade practice laws."
+        },
+        {
+          "id": "co-conduct-2",
+          "prompt": "If a Colorado life insurer becomes insolvent, covered claims may be paid (within limits) by the:",
+          "choices": ["FDIC", "Colorado Life and Health Insurance Protection Association", "Federal Reserve", "Division of Insurance general fund"],
+          "answer": 1,
+          "explanation": "The Colorado Life and Health Insurance Protection Association is the guaranty association that pays covered life/health claims up to statutory limits."
+        },
+        {
+          "id": "co-conduct-3",
+          "prompt": "A producer may use the existence of the guaranty association as a selling point when marketing policies.",
+          "choices": ["True", "False", "Only for annuities", "Only in writing"],
+          "answer": 1,
+          "explanation": "Using the guaranty association in advertising or sales solicitation is prohibited."
+        },
+        {
+          "id": "co-conduct-4",
+          "prompt": "A producer who keeps client premium funds in their personal checking account has engaged in:",
+          "choices": ["Permissible cash handling", "Commingling, a fiduciary violation", "Rebating", "A free-look transaction"],
+          "answer": 1,
+          "explanation": "Premiums are held in a fiduciary capacity; mixing them with personal funds (commingling) violates the producer's duty."
+        }
+      ]
+    }
+  ]
+}

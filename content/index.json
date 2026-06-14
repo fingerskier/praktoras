@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updated": "2026-06-14",
+  "modules": [
+    {
+      "id": "us",
+      "name": "General / Federal",
+      "abbr": "US",
+      "kind": "core",
+      "file": "us.json",
+      "description": "Insurance fundamentals plus federal law that applies in every state. Study this first, then add your state."
+    },
+    {
+      "id": "co",
+      "name": "Colorado",
+      "abbr": "CO",
+      "kind": "state",
+      "file": "co.json",
+      "description": "Colorado-specific licensing rules, statutes, and regulator (Division of Insurance) content."
+    },
+    {
+      "id": "tx",
+      "name": "Texas",
+      "abbr": "TX",
+      "kind": "state",
+      "file": "tx.json",
+      "description": "Texas-specific licensing rules, statutes, and regulator (Texas Department of Insurance) content."
+    }
+  ]
+}
